@@ -15,4 +15,4 @@ Occasionally, you may have a job or project that has the potential to run longer
 Employee Monitoring
 Keep tabs on how employees spend their time, and create a policy where overtime work must be authorized by a supervisor. If you feel an employee is purposely working slowly to generate additional income through overtime pay, confront the employee and reiterate the company’s overtime policy.
 You may not be able to eliminate overtime completely even though you practice the points discussed above. So, you need an Overtime Management Software to calculate overtime according to your company policy. An overtime management software can automate the processing of overtime without any manual intervention.
-AttendHRM is an HR Software with excellent Overtime Management features. AttendHRM allows you to define your overtime and payroll rules so that the overtime calculations can be fully automated.
+AttendHRM is an HR Software with excellent [Overtime Management](https://www.lenvica.com/overtime-management-software) features. AttendHRM allows you to define your overtime and payroll rules so that the overtime calculations can be fully automated.
